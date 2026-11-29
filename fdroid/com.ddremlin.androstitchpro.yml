@@ -1,0 +1,25 @@
+# Файл для репозитория fdroiddata: https://gitlab.com/fdroid/fdroiddata (папка metadata/)
+Categories:
+  - Graphics
+License: GPL-3.0-or-later
+AuthorName: Ddremlin
+SourceCode: https://github.com/Ddremlin/AndrostitchPro
+IssueTracker: https://github.com/Ddremlin/AndrostitchPro/issues
+
+AutoName: AndrostitchPro
+
+RepoType: git
+Repo: https://github.com/Ddremlin/AndrostitchPro.git
+
+Builds:
+  - versionName: 0.6.0
+    versionCode: 12
+    commit: v0.6.0
+    subdir: app
+    gradle:
+      - yes
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: 0.6.0
+CurrentVersionCode: 12

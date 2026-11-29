@@ -1,4 +1,4 @@
-package com.ddremlin.stitchpad.core
+package com.ddremlin.androstitchpro.core
 
 /**
  * Превращает картинку (уже уменьшенную до размера схемы, по пикселю на клетку)

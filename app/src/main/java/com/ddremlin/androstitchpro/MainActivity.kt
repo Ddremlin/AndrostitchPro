@@ -1,4 +1,4 @@
-package com.ddremlin.stitchpad
+package com.ddremlin.androstitchpro
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -11,8 +11,8 @@ import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
-import com.ddremlin.stitchpad.ui.EditorScreen
-import com.ddremlin.stitchpad.ui.EditorViewModel
+import com.ddremlin.androstitchpro.ui.EditorScreen
+import com.ddremlin.androstitchpro.ui.EditorViewModel
 
 class MainActivity : ComponentActivity() {
     private val vm: EditorViewModel by viewModels()

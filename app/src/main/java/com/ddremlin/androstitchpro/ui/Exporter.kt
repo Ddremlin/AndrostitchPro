@@ -1,4 +1,4 @@
-package com.ddremlin.stitchpad.ui
+package com.ddremlin.androstitchpro.ui
 
 import android.graphics.Bitmap
 import android.graphics.Canvas
@@ -7,10 +7,10 @@ import android.graphics.Paint
 import android.graphics.RectF
 import android.graphics.Typeface
 import android.graphics.pdf.PdfDocument
-import com.ddremlin.stitchpad.core.ColorMath
-import com.ddremlin.stitchpad.core.FlossUsage
-import com.ddremlin.stitchpad.core.Pattern
-import com.ddremlin.stitchpad.core.StitchKind
+import com.ddremlin.androstitchpro.core.ColorMath
+import com.ddremlin.androstitchpro.core.FlossUsage
+import com.ddremlin.androstitchpro.core.Pattern
+import com.ddremlin.androstitchpro.core.StitchKind
 import java.io.OutputStream
 import java.util.Locale
 import kotlin.math.max

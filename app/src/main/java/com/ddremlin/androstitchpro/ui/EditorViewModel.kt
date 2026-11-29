@@ -1,4 +1,4 @@
-package com.ddremlin.stitchpad.ui
+package com.ddremlin.androstitchpro.ui
 
 import android.app.Application
 import android.graphics.Bitmap
@@ -16,18 +16,18 @@ import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
-import com.ddremlin.stitchpad.core.Backstitch
-import com.ddremlin.stitchpad.core.CellRect
-import com.ddremlin.stitchpad.core.Clip
-import com.ddremlin.stitchpad.core.ConversionTable
-import com.ddremlin.stitchpad.core.Equivalents
-import com.ddremlin.stitchpad.core.Floss
-import com.ddremlin.stitchpad.core.FlossCatalog
-import com.ddremlin.stitchpad.core.Knot
-import com.ddremlin.stitchpad.core.Pattern
-import com.ddremlin.stitchpad.core.PatternIO
-import com.ddremlin.stitchpad.core.PhotoConverter
-import com.ddremlin.stitchpad.core.StitchKind
+import com.ddremlin.androstitchpro.core.Backstitch
+import com.ddremlin.androstitchpro.core.CellRect
+import com.ddremlin.androstitchpro.core.Clip
+import com.ddremlin.androstitchpro.core.ConversionTable
+import com.ddremlin.androstitchpro.core.Equivalents
+import com.ddremlin.androstitchpro.core.Floss
+import com.ddremlin.androstitchpro.core.FlossCatalog
+import com.ddremlin.androstitchpro.core.Knot
+import com.ddremlin.androstitchpro.core.Pattern
+import com.ddremlin.androstitchpro.core.PatternIO
+import com.ddremlin.androstitchpro.core.PhotoConverter
+import com.ddremlin.androstitchpro.core.StitchKind
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext

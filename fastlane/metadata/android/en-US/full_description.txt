@@ -1,0 +1,40 @@
+AndrostitchPro is a cross-stitch pattern designer for Android. Draw patterns by hand or turn a photo into a pattern, pick real floss colors, print the chart and track your progress while you stitch.
+
+<b>Editor</b>
+<ul>
+<li>Full cross, half (/ and \), quarter and three-quarter stitches, backstitch, French knots and beads</li>
+<li>Eraser, fill, color picker, pinch to zoom, undo/redo</li>
+<li>Color, symbol or combined view with a 10×10 grid</li>
+<li>Select, copy, cut, move and paste fragments, even between patterns</li>
+<li>Mirror, rotate and resize the canvas</li>
+</ul>
+
+<b>Photo to pattern</b>
+<ul>
+<li>Crop the photo (free, 1:1, 3:4, 4:3), automatic EXIF rotation</li>
+<li>Width in stitches, 2–80 colors, optional dithering, skip white background</li>
+<li>Perceptual color matching (CIE Lab) to the chosen floss brand</li>
+</ul>
+
+<b>Floss</b>
+<ul>
+<li>Built-in DMC (454 colors) and Anchor (446 colors) palettes</li>
+<li>Import any palette from a CSV file</li>
+<li>Convert a whole pattern between brands: DMC ↔ Anchor using a conversion chart, other brands by nearest color</li>
+</ul>
+
+<b>Stitching mode</b>
+<ul>
+<li>Mark finished stitches with your finger</li>
+<li>Progress for the whole pattern and for each color</li>
+<li>Highlight the current color and dim the rest</li>
+</ul>
+
+<b>Calculations and export</b>
+<ul>
+<li>Finished size on Aida 11, 14, 16, 18 and fabric size with margins</li>
+<li>Stitch counts and floss usage in skeins, beads in pieces</li>
+<li>Printable multi-page PDF with legend, PNG image, own .stp format for sharing</li>
+</ul>
+
+No ads, no tracking, no internet permission. Interface language: Russian.

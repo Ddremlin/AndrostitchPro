@@ -1,4 +1,4 @@
-package com.ddremlin.stitchpad.core
+package com.ddremlin.androstitchpro.core
 
 /**
  * Собственный текстовый формат схемы (.stp). Простой и устойчивый к версиям:

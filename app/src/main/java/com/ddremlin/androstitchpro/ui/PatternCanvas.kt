@@ -1,4 +1,4 @@
-package com.ddremlin.stitchpad.ui
+package com.ddremlin.androstitchpro.ui
 
 import android.graphics.Bitmap
 import android.graphics.Paint
@@ -33,10 +33,10 @@ import androidx.compose.ui.input.pointer.positionChange
 import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.IntSize
-import com.ddremlin.stitchpad.core.Clip
-import com.ddremlin.stitchpad.core.ColorMath
-import com.ddremlin.stitchpad.core.Pattern
-import com.ddremlin.stitchpad.core.StitchKind
+import com.ddremlin.androstitchpro.core.Clip
+import com.ddremlin.androstitchpro.core.ColorMath
+import com.ddremlin.androstitchpro.core.Pattern
+import com.ddremlin.androstitchpro.core.StitchKind
 import kotlin.math.ceil
 import kotlin.math.floor
 import kotlin.math.max

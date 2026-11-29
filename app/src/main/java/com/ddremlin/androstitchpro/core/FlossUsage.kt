@@ -1,4 +1,4 @@
-package com.ddremlin.stitchpad.core
+package com.ddremlin.androstitchpro.core
 
 import kotlin.math.ceil
 import kotlin.math.sqrt

@@ -1,4 +1,4 @@
-package com.ddremlin.stitchpad.ui
+package com.ddremlin.androstitchpro.ui
 
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image

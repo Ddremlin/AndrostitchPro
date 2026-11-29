@@ -1,0 +1,1 @@
+First F-Droid release: pattern editor, photo to pattern with cropping, DMC and Anchor palettes with conversion chart, stitching mode, PDF/PNG export.

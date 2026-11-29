@@ -5,15 +5,15 @@ plugins {
 }
 
 android {
-    namespace = "com.ddremlin.stitchpad"
+    namespace = "com.ddremlin.androstitchpro"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.ddremlin.stitchpad"
+        applicationId = "com.ddremlin.androstitchpro"
         minSdk = 26
         targetSdk = 35
-        versionCode = 11
-        versionName = "0.5.2"
+        versionCode = 12
+        versionName = "0.6.0"
     }
 
     // Постоянный ключ для тестовых сборок: каждая новая APK ставится поверх старой без удаления.
@@ -34,8 +34,8 @@ android {
         release {
             isMinifyEnabled = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
-            // Для публикации в Google Play подпишите своим ключом (signingConfigs).
-            signingConfig = signingConfigs.getByName("dev")
+            // Release собирается без подписи: F-Droid подписывает своим ключом,
+            // для Google Play подпишите своим секретным ключом.
         }
     }
     compileOptions {
@@ -50,6 +50,12 @@ android {
         )
     }
     buildFeatures { compose = true }
+
+    // F-Droid требует не встраивать в APK зашифрованный блок со списком зависимостей
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
+    }
 }
 
 dependencies {

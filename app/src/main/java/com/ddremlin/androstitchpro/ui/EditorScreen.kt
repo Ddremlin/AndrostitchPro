@@ -1,4 +1,4 @@
-package com.ddremlin.stitchpad.ui
+package com.ddremlin.androstitchpro.ui
 
 import android.net.Uri
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -59,7 +59,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.ddremlin.stitchpad.core.FlossUsage
+import com.ddremlin.androstitchpro.core.FlossUsage
 
 private sealed interface DialogState {
     data object None : DialogState

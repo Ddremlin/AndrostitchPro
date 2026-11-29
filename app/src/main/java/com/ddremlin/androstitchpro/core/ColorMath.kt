@@ -1,4 +1,4 @@
-package com.ddremlin.stitchpad.core
+package com.ddremlin.androstitchpro.core
 
 import kotlin.math.cbrt
 import kotlin.math.pow

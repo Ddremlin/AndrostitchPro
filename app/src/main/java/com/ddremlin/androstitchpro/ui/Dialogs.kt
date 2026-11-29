@@ -1,4 +1,4 @@
-package com.ddremlin.stitchpad.ui
+package com.ddremlin.androstitchpro.ui
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -55,13 +55,13 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.DialogProperties
 import androidx.compose.ui.unit.sp
-import com.ddremlin.stitchpad.core.ColorMath
-import com.ddremlin.stitchpad.core.Floss
-import com.ddremlin.stitchpad.core.FlossCatalog
-import com.ddremlin.stitchpad.core.FlossUsage
-import com.ddremlin.stitchpad.core.PaletteEntry
-import com.ddremlin.stitchpad.core.Pattern
-import com.ddremlin.stitchpad.core.PhotoConverter
+import com.ddremlin.androstitchpro.core.ColorMath
+import com.ddremlin.androstitchpro.core.Floss
+import com.ddremlin.androstitchpro.core.FlossCatalog
+import com.ddremlin.androstitchpro.core.FlossUsage
+import com.ddremlin.androstitchpro.core.PaletteEntry
+import com.ddremlin.androstitchpro.core.Pattern
+import com.ddremlin.androstitchpro.core.PhotoConverter
 import java.io.File
 import java.text.DateFormat
 import java.util.Date

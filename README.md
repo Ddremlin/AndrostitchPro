@@ -25,6 +25,19 @@
 
 **Командная строка:** `./gradlew assembleDebug` (нужны JDK 17 и Android SDK 35).
 
+## Лицензия
+GPL-3.0-or-later, полный текст в файле `LICENSE`.
+
+Таблицы цветов: DMC — по данным github.com/kohsuke/dmc-cross-stitch, Anchor и соответствие DMC → Anchor — по таблицам artpatt.com.
+Значения RGB приблизительные, перед покупкой ниток сверяйтесь с физической картой цветов.
+
+## F-Droid
+- Описание, иконка и история изменений лежат в `fastlane/metadata/android/` (en-US, ru-RU), F-Droid берёт их оттуда.
+- Скриншоты положите в `fastlane/metadata/android/en-US/images/phoneScreenshots/` (1.png, 2.png, …).
+- Каждая версия публикуется git-тегом вида `v0.6.0`; `versionCode` и `versionName` в `app/build.gradle.kts` должны совпадать с тегом.
+- Release-сборка не подписывается: F-Droid подписывает своим ключом. Ключ `keystore/stitchpad-dev.jks` нужен только для тестовых debug-сборок.
+- Готовый файл метаданных для заявки в F-Droid: `fdroid/com.ddremlin.androstitchpro.yml`.
+
 ## Структура
 - `core/` — чистый Kotlin без Android: модель схемы, преобразования, цвета DMC, квантование фото, формат файла, расход ниток
 - `ui/` — Compose: холст, экран редактора, диалоги, ViewModel, экспорт PDF и PNG
